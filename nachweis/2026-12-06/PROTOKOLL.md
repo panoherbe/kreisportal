@@ -1,7 +1,9 @@
 # Messprotokoll vom 06.12.2026
 
-Gemessen wurde der Stand von Commit `40eaae5` (Website-Code unverändert seit diesem Commit), Messlauf
-beendet am 06.12.2026 um 21:04 Uhr (Zeitstempel `erstellt` in `ergebnisse.json`). Jede Zahl unten steht
+Gemessen wurde der Stand von Commit `40eaae5`, Messlauf beendet am 06.12.2026 um 21:04 Uhr
+(Zeitstempel `erstellt` in `ergebnisse.json`). Danach nur noch geändert: Commit `1ccd781` lässt bei
+Abrufen für die statische Vorschau die Versionsangabe `?ver=` an Stilvorlage und Skript weg; die
+laufende Website ist dadurch unverändert. Jede Zahl unten steht
 in einer Datei dieses Ordners; `ergebnisse.json` fasst sie zusammen.
 
 **Hinweis zur Last:** Der Messrechner lief unter fremder Last (viele andere Container). Ladezeiten
