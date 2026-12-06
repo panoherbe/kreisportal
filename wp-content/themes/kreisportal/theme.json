@@ -1,0 +1,99 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": false,
+		"layout": {
+			"contentSize": "48rem",
+			"wideSize": "76rem"
+		},
+		"color": {
+			"custom": false,
+			"customGradient": false,
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"defaultDuotone": false,
+			"palette": [
+				{ "slug": "grund", "name": "Grund (Weiß)", "color": "#ffffff" },
+				{ "slug": "flaeche", "name": "Fläche (hell)", "color": "#eef3f4" },
+				{ "slug": "text", "name": "Text", "color": "#1b2426" },
+				{ "slug": "leise", "name": "Text leise", "color": "#4a5659" },
+				{ "slug": "primaer", "name": "Petrol", "color": "#0b5866" },
+				{ "slug": "primaer-dunkel", "name": "Petrol dunkel", "color": "#073d47" },
+				{ "slug": "linie", "name": "Linie", "color": "#6b7b7e" },
+				{ "slug": "hinweis", "name": "Hinweis (hellgelb)", "color": "#fff4d6" }
+			]
+		},
+		"typography": {
+			"customFontSize": false,
+			"defaultFontSizes": false,
+			"dropCap": false,
+			"fluid": true,
+			"fontFamilies": [
+				{
+					"slug": "system",
+					"name": "Systemschrift",
+					"fontFamily": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Noto Sans\", \"Liberation Sans\", Arial, sans-serif"
+				}
+			],
+			"fontSizes": [
+				{ "slug": "klein", "name": "Klein", "size": "1rem", "fluid": false },
+				{ "slug": "normal", "name": "Normal", "size": "1.125rem", "fluid": false },
+				{ "slug": "mittel", "name": "Mittel", "size": "1.25rem", "fluid": false },
+				{ "slug": "gross", "name": "Groß", "size": "1.5rem", "fluid": { "min": "1.375rem", "max": "1.5rem" } },
+				{ "slug": "xl", "name": "Sehr groß", "size": "2rem", "fluid": { "min": "1.625rem", "max": "2rem" } },
+				{ "slug": "xxl", "name": "Titel", "size": "2.75rem", "fluid": { "min": "1.875rem", "max": "2.75rem" } }
+			]
+		},
+		"spacing": {
+			"defaultSpacingSizes": false,
+			"units": [ "rem", "%", "px", "vw" ],
+			"spacingSizes": [
+				{ "slug": "20", "name": "Klein", "size": "0.5rem" },
+				{ "slug": "40", "name": "Mittel", "size": "1rem" },
+				{ "slug": "60", "name": "Groß", "size": "2rem" },
+				{ "slug": "80", "name": "Sehr groß", "size": "3rem" }
+			]
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--grund)",
+			"text": "var(--wp--preset--color--text)"
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--system)",
+			"fontSize": "var(--wp--preset--font-size--normal)",
+			"lineHeight": "1.6"
+		},
+		"spacing": {
+			"blockGap": "1.25rem",
+			"padding": { "top": "0", "right": "0", "bottom": "0", "left": "0" }
+		},
+		"elements": {
+			"link": {
+				"color": { "text": "var(--wp--preset--color--primaer)" },
+				"typography": { "textDecoration": "underline" },
+				":hover": { "color": { "text": "var(--wp--preset--color--primaer-dunkel)" } }
+			},
+			"heading": {
+				"color": { "text": "var(--wp--preset--color--text)" },
+				"typography": { "fontWeight": "700", "lineHeight": "1.25" }
+			},
+			"h1": { "typography": { "fontSize": "var(--wp--preset--font-size--xxl)" } },
+			"h2": { "typography": { "fontSize": "var(--wp--preset--font-size--xl)" } },
+			"h3": { "typography": { "fontSize": "var(--wp--preset--font-size--gross)" } },
+			"h4": { "typography": { "fontSize": "var(--wp--preset--font-size--mittel)" } },
+			"button": {
+				"color": { "background": "var(--wp--preset--color--primaer)", "text": "#ffffff" },
+				"border": { "radius": "6px" },
+				":hover": { "color": { "background": "var(--wp--preset--color--primaer-dunkel)", "text": "#ffffff" } }
+			}
+		}
+	},
+	"templateParts": [
+		{ "name": "header", "title": "Kopfbereich", "area": "header" },
+		{ "name": "footer", "title": "Fußbereich", "area": "footer" }
+	]
+}
