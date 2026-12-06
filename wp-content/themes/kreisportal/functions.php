@@ -32,6 +32,13 @@ add_action(
 	}
 );
 
+/* Statische Vorschau: Dateiadressen ohne „?ver=“, damit die Dateinamen auch unter Windows gültig sind. */
+function kreisportal_ohne_version( string $adresse ): string {
+	return ( function_exists( 'kp_statisch' ) && kp_statisch() ) ? remove_query_arg( 'ver', $adresse ) : $adresse;
+}
+add_filter( 'style_loader_src', 'kreisportal_ohne_version', 20 );
+add_filter( 'script_loader_src', 'kreisportal_ohne_version', 20 );
+
 /* Eigener Sprunglink im HTML statt des per JavaScript eingefügten Kern-Sprunglinks. */
 remove_action( 'wp_enqueue_scripts', 'wp_enqueue_block_template_skip_link' );
 remove_action( 'wp_footer', 'the_block_template_skip_link' );
