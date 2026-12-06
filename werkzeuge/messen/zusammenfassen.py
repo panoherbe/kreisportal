@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fasst die Rohdaten eines Messlaufs zu ergebnisse.json und PROTOKOLL.md zusammen.
+"""Fasst die Rohdaten eines Messlaufs zu ergebnisse.json zusammen (PROTOKOLL.md schreibt ein Mensch daraus).
 
 Jede Zahl im Protokoll stammt aus einer Datei in diesem Ordner. Aufruf: zusammenfassen.py nachweis/<Datum>
 """

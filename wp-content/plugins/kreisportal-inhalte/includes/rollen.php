@@ -88,8 +88,13 @@ add_filter(
 		if ( ! $post || ! str_starts_with( $post->post_type, 'kp_' ) || 'auto-draft' === $post->post_status ) {
 			return $rechte;
 		}
+		if ( user_can( $user_id, 'kp_alle_fachbereiche' ) ) {
+			return $rechte;
+		}
 		$fachbereich = (string) get_user_meta( $user_id, 'kp_fachbereich', true );
-		if ( '' === $fachbereich || user_can( $user_id, 'kp_alle_fachbereiche' ) ) {
+		if ( '' === $fachbereich ) {
+			// Ohne zugewiesenen Fachbereich darf die Fachredaktion nichts bearbeiten.
+			$rechte[] = 'do_not_allow';
 			return $rechte;
 		}
 		$begriffe = wp_get_object_terms( $post->ID, 'kp_fachbereich', array( 'fields' => 'slugs' ) );

@@ -1,0 +1,73 @@
+{
+ "sprunglink": {
+  "erster_tab": {
+   "tag": "a",
+   "text": "Zum Inhalt springen",
+   "bereich": "header",
+   "sichtbar_markiert": true,
+   "im_bild": true
+  },
+  "sichtbar_bei_fokus": true,
+  "nach_enter": {
+   "hash": "#inhalt",
+   "aktiv": "inhalt"
+  },
+  "naechster_tab_im_hauptbereich": true
+ },
+ "startseite_tab_durchlauf": {
+  "stopps": 66,
+  "mit_sichtbarer_fokusmarkierung": 66,
+  "ohne_markierung": [],
+  "erste_15": [
+   "a: Zum Inhalt springen [header]",
+   "a: Deutsch [Sprachen]",
+   "a: English\n(Englisch) [Sprachen]",
+   "a: Leichte Sprache [Sprachen]",
+   "a: Dolnoserbski\n(Niedersorbisch) [Sprachen]",
+   "a: Gebärdensprache [Zugänge]",
+   "a: Intranet für Beschäftigte [Zugänge]",
+   "a: Landkreis Lindenheide\nKreisverwaltung [header]",
+   "a: Dienstleistungen [Hauptmenü]",
+   "a: Verwaltung [Hauptmenü]",
+   "a: Ansprechpersonen [Hauptmenü]",
+   "a: Standorte [Hauptmenü]",
+   "a: Aktuelles [Hauptmenü]",
+   "a: Veranstaltungen [Hauptmenü]",
+   "a: Karriere [Hauptmenü]"
+  ],
+  "endet_ohne_falle": true
+ },
+ "suche_tastatur": {
+  "tippfehler_fuererschein_vorschlag": "Führerschein",
+  "auto_anmelden_erster_treffer": "Fahrzeug zulassen"
+ },
+ "menue_mobil": {
+  "vorher": {
+   "knopf_sichtbar": true,
+   "aria_expanded": "false",
+   "menue_sichtbar": false
+  },
+  "knopf_per_tab_erreicht": true,
+  "nach_enter": {
+   "aria_expanded": "true",
+   "menue_sichtbar": true
+  },
+  "naechster_tab": {
+   "tag": "a",
+   "text": "Dienstleistungen",
+   "bereich": "Hauptmenü",
+   "sichtbar_markiert": true,
+   "im_bild": true
+  },
+  "nach_escape": {
+   "aria_expanded": "false",
+   "menue_sichtbar": false,
+   "fokus_zurueck_auf_knopf": true
+  }
+ },
+ "ohne_javascript": {
+  "menue_sichtbar": true,
+  "menueknopf_versteckt": true,
+  "suche_liefert_treffer": 2
+ }
+}

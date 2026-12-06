@@ -346,3 +346,36 @@ add_filter(
 	10,
 	2
 );
+
+/** Benutzerliste der REST-API und Autorenseiten nur für Angemeldete: Anmeldenamen bleiben intern. */
+add_filter(
+	'rest_endpoints',
+	static function ( array $endpunkte ): array {
+		if ( ! is_user_logged_in() ) {
+			foreach ( array_keys( $endpunkte ) as $route ) {
+				if ( str_starts_with( $route, '/wp/v2/users' ) ) {
+					unset( $endpunkte[ $route ] );
+				}
+			}
+		}
+		return $endpunkte;
+	}
+);
+add_filter(
+	'redirect_canonical',
+	static function ( $ziel ) {
+		return isset( $_GET['author'] ) ? false : $ziel; // phpcs:ignore WordPress.Security.NonceVerification
+	}
+);
+add_action(
+	'template_redirect',
+	static function (): void {
+		if ( ! is_user_logged_in() && ( is_author() || isset( $_GET['author'] ) ) ) { // phpcs:ignore WordPress.Security.NonceVerification
+			global $wp_query;
+			$wp_query->set_404();
+			status_header( 404 );
+			nocache_headers();
+		}
+	},
+	1
+);

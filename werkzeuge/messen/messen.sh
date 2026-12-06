@@ -1,6 +1,6 @@
 #!/bin/sh
 # Messlauf: Barrierefreiheit, Tastatur, Struktur, Rechte, HTML-Prüfung, Bilder.
-# Ergebnis: nachweis/<Datum>/ (ergebnisse.json, PROTOKOLL.md, Rohdaten) und medien/*.jpg.
+# Ergebnis: nachweis/<Datum>/ (ergebnisse.json, Rohdaten) und medien/*.jpg; PROTOKOLL.md schreibt ein Mensch aus ergebnisse.json.
 #   werkzeuge/messen/messen.sh            alles
 #   NUR=axe werkzeuge/messen/messen.sh    nur ein Teil (axe, tastatur, struktur, bilder)
 set -eu
@@ -24,7 +24,7 @@ esac
 
 docker compose run --rm -T cli wp eval-file /werkzeuge/messen/rechte.php > "$AUS/rechte.json"
 docker compose run --rm -T cli wp eval-file /werkzeuge/messen/versionen.php > "$AUS/versionen-installation.json"
-docker compose exec -T wordpress sh -c 'test -f wp-content/debug.log && wc -l < wp-content/debug.log || echo 0' > "$AUS/php-protokoll-zeilen.txt"
+docker compose exec -T wordpress sh -c 'test -f /tmp/kreisportal-debug.log && wc -l < /tmp/kreisportal-debug.log || echo 0' > "$AUS/php-protokoll-zeilen.txt"
 for bild in wordpress:7.1.5-php8.6-apache wordpress:cli-2.12.0-php8.6 mariadb:12.3.4 mcr.microsoft.com/playwright/python:v1.65.3-noble ghcr.io/validator/validator:latest; do
 	printf '%s %s\n' "$bild" "$(docker image inspect "$bild" --format '{{index .RepoDigests 0}}')"
 done > "$AUS/images.txt"

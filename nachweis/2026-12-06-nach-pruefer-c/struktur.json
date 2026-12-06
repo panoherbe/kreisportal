@@ -1,0 +1,210 @@
+{
+ "json_ld": {
+  "/": {
+   "gefunden": [
+    "GovernmentOrganization",
+    "WebSite"
+   ],
+   "erwartet": [
+    "GovernmentOrganization",
+    "WebSite"
+   ],
+   "ok": true
+  },
+  "/dienstleistungen/fahrzeug-zulassen/": {
+   "gefunden": [
+    "GovernmentService",
+    "BreadcrumbList"
+   ],
+   "erwartet": [
+    "GovernmentService",
+    "BreadcrumbList"
+   ],
+   "ok": true
+  },
+  "/veranstaltungen/kreistag-sitzung/": {
+   "gefunden": [
+    "Event",
+    "BreadcrumbList"
+   ],
+   "erwartet": [
+    "Event",
+    "BreadcrumbList"
+   ],
+   "ok": true
+  },
+  "/stellen/sachbearbeitung-kfz-zulassung/": {
+   "gefunden": [
+    "JobPosting",
+    "BreadcrumbList"
+   ],
+   "erwartet": [
+    "JobPosting",
+    "BreadcrumbList"
+   ],
+   "ok": true
+  },
+  "/verwaltung/landraetin/dezernat-2/strassenverkehrsamt/": {
+   "gefunden": [
+    "GovernmentOrganization",
+    "BreadcrumbList"
+   ],
+   "erwartet": [
+    "GovernmentOrganization",
+    "BreadcrumbList"
+   ],
+   "ok": true
+  },
+  "/standorte/kreishaus-haselfurt/": {
+   "gefunden": [
+    "GovernmentOffice",
+    "BreadcrumbList"
+   ],
+   "erwartet": [
+    "GovernmentOffice",
+    "BreadcrumbList"
+   ],
+   "ok": true
+  },
+  "/ansprechpersonen/nora-normal/": {
+   "gefunden": [
+    "Person",
+    "BreadcrumbList"
+   ],
+   "erwartet": [
+    "Person",
+    "BreadcrumbList"
+   ],
+   "ok": true
+  },
+  "/aktuelles/": {
+   "gefunden": [
+    "BreadcrumbList"
+   ],
+   "erwartet": [
+    "BreadcrumbList"
+   ],
+   "ok": true
+  }
+ },
+ "sprachen": {
+  "/": {
+   "html_lang": "de",
+   "hreflang": [
+    "de",
+    "dsb",
+    "en",
+    "x-default"
+   ]
+  },
+  "/en/": {
+   "html_lang": "en",
+   "hreflang": [
+    "de",
+    "dsb",
+    "en",
+    "x-default"
+   ]
+  },
+  "/dsb/": {
+   "html_lang": "dsb",
+   "hreflang": [
+    "de",
+    "dsb",
+    "en",
+    "x-default"
+   ]
+  },
+  "/leichte-sprache/": {
+   "html_lang": "de",
+   "hreflang": [
+    "de",
+    "dsb",
+    "en",
+    "x-default"
+   ]
+  }
+ },
+ "sitemap": {
+  "teil_sitemaps": 13,
+  "adressen": 121,
+  "intranet_adressen": []
+ },
+ "llms_txt": {
+  "status": 200,
+  "typ": "text/plain; charset=utf-8",
+  "zeilen": 49
+ },
+ "schnittstellen": {
+  "dienstleistungen_json": 26,
+  "dienstleistungen_csv": {
+   "status": 200,
+   "typ": "text/csv; charset=utf-8",
+   "zeilen_ohne_kopf": 26,
+   "kopf": "id;titel;kurzbeschreibung;adresse;lebenslagen;fachbereich;zustaendige_stelle;voraussetzungen;unterlagen;kosten;bearbeitungsdauer;fristen;rechtsgrundlagen;online_antrag;terminbuchung;suchbegriffe;geaen"
+  },
+  "ansprechpersonen_json": 23,
+  "interne_person_in_export": false
+ },
+ "intranet_ohne_anmeldung": {
+  "/intranet/": {
+   "status": 302,
+   "weiter_nach": "/wp-login.php?redirect_to=http%3A%2F%2F127.0.0.1%3A18480%2Fintranet%2F"
+  },
+  "/intranet/telefonverzeichnis/": {
+   "status": 302,
+   "weiter_nach": "/wp-login.php?redirect_to=http%3A%2F%2F127.0.0.1%3A18480%2Fintranet%2Ftelefonver"
+  },
+  "/intranet/meldungen/phishing-warnung/": {
+   "status": 302,
+   "weiter_nach": "/wp-login.php?redirect_to=http%3A%2F%2F127.0.0.1%3A18480%2Fintranet%2Fmeldungen%"
+  },
+  "/intranet/datei/dienstanweisung-it.pdf": {
+   "status": 302,
+   "weiter_nach": "/wp-login.php?redirect_to=http%3A%2F%2F127.0.0.1%3A18480%2Fintranet%2Fdatei%2Fdi"
+  },
+  "/wp-content/kreisportal-intern/dienstanweisung-it.pdf": {
+   "status": 403,
+   "weiter_nach": ""
+  },
+  "/ansprechpersonen/theo-testfall/ (interne Person)": {
+   "status": 404,
+   "weiter_nach": ""
+  },
+  "REST kp_meldung Einträge": 0,
+  "REST interne Person gefunden": 0,
+  "Suche nach interner Person, Treffer": 0
+ },
+ "intranet_mit_anmeldung": {
+  "/intranet/ status": 200,
+  "Datei status": 200,
+  "Datei typ": "application/pdf",
+  "wp-admin landet auf": "/intranet/"
+ },
+ "datenschutz": {
+  "fremde_anfragen": [],
+  "cookies_nach_5_seiten": 0
+ },
+ "seitengewicht": {
+  "/": {
+   "anfragen": 3,
+   "uebertragen_kb": 16.8
+  },
+  "/dienstleistungen/": {
+   "anfragen": 3,
+   "uebertragen_kb": 9.4
+  },
+  "/dienstleistungen/fahrzeug-zulassen/": {
+   "anfragen": 3,
+   "uebertragen_kb": 9.5
+  },
+  "/standorte/": {
+   "anfragen": 3,
+   "uebertragen_kb": 8.5
+  },
+  "/?s=Wohngeld": {
+   "anfragen": 3,
+   "uebertragen_kb": 8.2
+  }
+ }
+}

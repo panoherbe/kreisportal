@@ -10,7 +10,7 @@ x-wp-umgebung: &wp-umgebung
   WORDPRESS_DB_PASSWORD: ${KP_DB_PASSWORT:?KP_DB_PASSWORT fehlt, siehe .env.beispiel}
   WORDPRESS_TABLE_PREFIX: kp_
   KP_URL: ${KP_URL:-http://127.0.0.1:18480}
-  # Fehler nur ins Protokoll wp-content/debug.log, nie auf die Seite.
+  # Fehler nur ins Protokoll /tmp/kreisportal-debug.log (außerhalb des Web-Verzeichnisses), nie auf die Seite.
   WORDPRESS_DEBUG: "1"
   WORDPRESS_CONFIG_EXTRA: |
     define('WP_HOME', getenv('KP_URL'));
@@ -19,7 +19,7 @@ x-wp-umgebung: &wp-umgebung
     define('AUTOMATIC_UPDATER_DISABLED', true);
     define('WP_ENVIRONMENT_TYPE', 'local');
     define('WP_DEBUG_DISPLAY', false);
-    define('WP_DEBUG_LOG', '/var/www/html/wp-content/debug.log');
+    define('WP_DEBUG_LOG', '/tmp/kreisportal-debug.log');
 
 services:
   db:

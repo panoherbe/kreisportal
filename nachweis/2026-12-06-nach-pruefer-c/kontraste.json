@@ -1,0 +1,98 @@
+[
+ {
+  "paar": "Karte: Ortsnamen auf der Kreisfläche",
+  "vorne": "#4a5659",
+  "hinten": "#e4eee1",
+  "verhaeltnis": 6.37,
+  "mindestens": 4.5,
+  "ok": true
+ },
+ {
+  "paar": "Karte: Ortsnamen auf dem Kartenhintergrund",
+  "vorne": "#4a5659",
+  "hinten": "#f6faf4",
+  "verhaeltnis": 7.19,
+  "mindestens": 4.5,
+  "ok": true
+ },
+ {
+  "paar": "Karte: Nummer auf Standort-Punkt",
+  "vorne": "#ffffff",
+  "hinten": "#0b5866",
+  "verhaeltnis": 8.07,
+  "mindestens": 4.5,
+  "ok": true
+ },
+ {
+  "paar": "Karte: Nummer auf nicht hervorgehobenem Punkt",
+  "vorne": "#ffffff",
+  "hinten": "#5a6a6d",
+  "verhaeltnis": 5.65,
+  "mindestens": 4.5,
+  "ok": true
+ },
+ {
+  "paar": "Karte: Kreisgrenze gegen Hintergrund (Grafik, 3:1)",
+  "vorne": "#6b7b7e",
+  "hinten": "#f6faf4",
+  "verhaeltnis": 4.18,
+  "mindestens": 3.0,
+  "ok": true
+ },
+ {
+  "paar": "Tabelle: Text auf Weiß",
+  "vorne": "#1b2426",
+  "hinten": "#ffffff",
+  "verhaeltnis": 15.83,
+  "mindestens": 4.5,
+  "ok": true
+ },
+ {
+  "paar": "Tabelle: Text auf Zebrastreifen",
+  "vorne": "#1b2426",
+  "hinten": "#f6f9f9",
+  "verhaeltnis": 14.95,
+  "mindestens": 4.5,
+  "ok": true
+ },
+ {
+  "paar": "Tabelle: Verweis auf Zebrastreifen",
+  "vorne": "#0b5866",
+  "hinten": "#f6f9f9",
+  "verhaeltnis": 7.62,
+  "mindestens": 4.5,
+  "ok": true
+ },
+ {
+  "paar": "Tabelle: Kopfzeile Weiß auf Petrol",
+  "vorne": "#ffffff",
+  "hinten": "#0b5866",
+  "verhaeltnis": 8.07,
+  "mindestens": 4.5,
+  "ok": true
+ },
+ {
+  "paar": "Etikett „offen“",
+  "vorne": "#ffffff",
+  "hinten": "#1d5e33",
+  "verhaeltnis": 7.77,
+  "mindestens": 4.5,
+  "ok": true
+ },
+ {
+  "paar": "Etikett „beendet“",
+  "vorne": "#2c3436",
+  "hinten": "#e6e9ea",
+  "verhaeltnis": 10.42,
+  "mindestens": 4.5,
+  "ok": true
+ },
+ {
+  "paar": "Etikett „Intern“",
+  "vorne": "#ffffff",
+  "hinten": "#5b2e83",
+  "verhaeltnis": 9.71,
+  "mindestens": 4.5,
+  "ok": true
+ }
+]

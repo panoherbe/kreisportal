@@ -1,0 +1,562 @@
+{
+ "datum": "2026-12-06-nach-pruefer-c",
+ "erstellt": "2026-12-06T21:30:32+01:00",
+ "hinweis_last": "Der Messrechner lief unter fremder Last (viele andere Container). Ladezeiten wurden deshalb nicht gemessen; alle Zahlen hier sind lastunabhängig.",
+ "versionen": {
+  "installation": {
+   "wordpress": "7.1.5",
+   "php": "8.6.0",
+   "datenbank": "12.3.4-MariaDB-ubu2404",
+   "sprache": "de_DE",
+   "theme": "Kreisportal 0.1.0",
+   "plugins": [
+    "kreisportal-inhalte/kreisportal-inhalte.php"
+   ],
+   "inhalte": {
+    "kp_dienstleistung": 26,
+    "kp_person": 27,
+    "kp_einheit": 19,
+    "kp_standort": 4,
+    "kp_veranstaltung": 10,
+    "kp_stelle": 4,
+    "kp_ausschreibung": 3,
+    "kp_meldung": 5,
+    "kp_wissen": 11,
+    "kp_intranet": 12,
+    "post": 6,
+    "page": 12
+   }
+  },
+  "browser": {
+   "playwright": "chromium",
+   "chromium": "159.0.8154.6"
+  },
+  "html_pruefer": "26.11.28 (a0cdb41)",
+  "images": {
+   "wordpress:7.1.5-php8.6-apache": "wordpress@sha256:462758be945c1b380dccc4bb659decd8db7af45d0b7b124490839e658ffc28a4",
+   "wordpress:cli-2.12.0-php8.6": "wordpress@sha256:8a5eb918e3c5db3ad25ec2aea80fd4701903755a719311343ba27a81e5578a0e",
+   "mariadb:12.3.4": "mariadb@sha256:627879448e584e4483ca080e2278c504e222324a745185b4e313a4e9a5ae3bba",
+   "mcr.microsoft.com/playwright/python:v1.65.3-noble": "mcr.microsoft.com/playwright/python@sha256:480ed4660a817474a498c4d4f8cd58871a6d4354e57aa048d8ed53c3f2cc17f6",
+   "ghcr.io/validator/validator:latest": "ghcr.io/validator/validator@sha256:2dd4135ca29ec0ebf40d8cc34041214f43a516396384283ea92c98e67a3cd5e2"
+  },
+  "playwright_python": "1.65.3"
+ },
+ "barrierefreiheit": {
+  "axe_core": "4.14.1",
+  "regelsaetze": [
+   "wcag2a",
+   "wcag2aa",
+   "wcag21a",
+   "wcag21aa",
+   "wcag22aa"
+  ],
+  "ansichten": 46,
+  "ansichten_oeffentlich": 32,
+  "ansichten_intranet": 14,
+  "pruefungen_gesamt": 92,
+  "geraete": [
+   "desktop",
+   "mobil"
+  ],
+  "verstoesse_stellen": 0,
+  "pruefungen_mit_verstoessen": 0,
+  "verstoesse_je_regel": {},
+  "handpruefung_je_regel": {
+   "color-contrast": 153
+  },
+  "status_nicht_200": []
+ },
+ "barrierefreiheit_erster_lauf": null,
+ "tastatur": {
+  "sprunglink": {
+   "erster_tab": {
+    "tag": "a",
+    "text": "Zum Inhalt springen",
+    "bereich": "header",
+    "sichtbar_markiert": true,
+    "im_bild": true
+   },
+   "sichtbar_bei_fokus": true,
+   "nach_enter": {
+    "hash": "#inhalt",
+    "aktiv": "inhalt"
+   },
+   "naechster_tab_im_hauptbereich": true
+  },
+  "startseite_tab_durchlauf": {
+   "stopps": 66,
+   "mit_sichtbarer_fokusmarkierung": 66,
+   "ohne_markierung": [],
+   "erste_15": [
+    "a: Zum Inhalt springen [header]",
+    "a: Deutsch [Sprachen]",
+    "a: English\n(Englisch) [Sprachen]",
+    "a: Leichte Sprache [Sprachen]",
+    "a: Dolnoserbski\n(Niedersorbisch) [Sprachen]",
+    "a: Gebärdensprache [Zugänge]",
+    "a: Intranet für Beschäftigte [Zugänge]",
+    "a: Landkreis Lindenheide\nKreisverwaltung [header]",
+    "a: Dienstleistungen [Hauptmenü]",
+    "a: Verwaltung [Hauptmenü]",
+    "a: Ansprechpersonen [Hauptmenü]",
+    "a: Standorte [Hauptmenü]",
+    "a: Aktuelles [Hauptmenü]",
+    "a: Veranstaltungen [Hauptmenü]",
+    "a: Karriere [Hauptmenü]"
+   ],
+   "endet_ohne_falle": true
+  },
+  "suche_tastatur": {
+   "tippfehler_fuererschein_vorschlag": "Führerschein",
+   "auto_anmelden_erster_treffer": "Fahrzeug zulassen"
+  },
+  "menue_mobil": {
+   "vorher": {
+    "knopf_sichtbar": true,
+    "aria_expanded": "false",
+    "menue_sichtbar": false
+   },
+   "knopf_per_tab_erreicht": true,
+   "nach_enter": {
+    "aria_expanded": "true",
+    "menue_sichtbar": true
+   },
+   "naechster_tab": {
+    "tag": "a",
+    "text": "Dienstleistungen",
+    "bereich": "Hauptmenü",
+    "sichtbar_markiert": true,
+    "im_bild": true
+   },
+   "nach_escape": {
+    "aria_expanded": "false",
+    "menue_sichtbar": false,
+    "fokus_zurueck_auf_knopf": true
+   }
+  },
+  "ohne_javascript": {
+   "menue_sichtbar": true,
+   "menueknopf_versteckt": true,
+   "suche_liefert_treffer": 2
+  }
+ },
+ "html_pruefung": {
+  "fehler": 0,
+  "warnungen": 0,
+  "je_seite": {
+   "aktuelles.html": {
+    "info": 4
+   },
+   "ansprechperson.html": {
+    "info": 5
+   },
+   "ausschreibungen.html": {
+    "info": 4
+   },
+   "dienstleistung.html": {
+    "info": 5
+   },
+   "dienstleistungen.html": {
+    "info": 4
+   },
+   "dsb.html": {
+    "info": 5
+   },
+   "leichte-sprache.html": {
+    "info": 5
+   },
+   "standorte.html": {
+    "info": 4
+   },
+   "startseite.html": {
+    "info": 5
+   },
+   "stelle.html": {
+    "info": 5
+   },
+   "suche.html": {
+    "info": 4
+   },
+   "veranstaltung.html": {
+    "info": 5
+   },
+   "verwaltung.html": {
+    "info": 4
+   }
+  },
+  "meldungen": [],
+  "seiten": 13
+ },
+ "struktur": {
+  "json_ld": {
+   "/": {
+    "gefunden": [
+     "GovernmentOrganization",
+     "WebSite"
+    ],
+    "erwartet": [
+     "GovernmentOrganization",
+     "WebSite"
+    ],
+    "ok": true
+   },
+   "/dienstleistungen/fahrzeug-zulassen/": {
+    "gefunden": [
+     "GovernmentService",
+     "BreadcrumbList"
+    ],
+    "erwartet": [
+     "GovernmentService",
+     "BreadcrumbList"
+    ],
+    "ok": true
+   },
+   "/veranstaltungen/kreistag-sitzung/": {
+    "gefunden": [
+     "Event",
+     "BreadcrumbList"
+    ],
+    "erwartet": [
+     "Event",
+     "BreadcrumbList"
+    ],
+    "ok": true
+   },
+   "/stellen/sachbearbeitung-kfz-zulassung/": {
+    "gefunden": [
+     "JobPosting",
+     "BreadcrumbList"
+    ],
+    "erwartet": [
+     "JobPosting",
+     "BreadcrumbList"
+    ],
+    "ok": true
+   },
+   "/verwaltung/landraetin/dezernat-2/strassenverkehrsamt/": {
+    "gefunden": [
+     "GovernmentOrganization",
+     "BreadcrumbList"
+    ],
+    "erwartet": [
+     "GovernmentOrganization",
+     "BreadcrumbList"
+    ],
+    "ok": true
+   },
+   "/standorte/kreishaus-haselfurt/": {
+    "gefunden": [
+     "GovernmentOffice",
+     "BreadcrumbList"
+    ],
+    "erwartet": [
+     "GovernmentOffice",
+     "BreadcrumbList"
+    ],
+    "ok": true
+   },
+   "/ansprechpersonen/nora-normal/": {
+    "gefunden": [
+     "Person",
+     "BreadcrumbList"
+    ],
+    "erwartet": [
+     "Person",
+     "BreadcrumbList"
+    ],
+    "ok": true
+   },
+   "/aktuelles/": {
+    "gefunden": [
+     "BreadcrumbList"
+    ],
+    "erwartet": [
+     "BreadcrumbList"
+    ],
+    "ok": true
+   }
+  },
+  "sprachen": {
+   "/": {
+    "html_lang": "de",
+    "hreflang": [
+     "de",
+     "dsb",
+     "en",
+     "x-default"
+    ]
+   },
+   "/en/": {
+    "html_lang": "en",
+    "hreflang": [
+     "de",
+     "dsb",
+     "en",
+     "x-default"
+    ]
+   },
+   "/dsb/": {
+    "html_lang": "dsb",
+    "hreflang": [
+     "de",
+     "dsb",
+     "en",
+     "x-default"
+    ]
+   },
+   "/leichte-sprache/": {
+    "html_lang": "de",
+    "hreflang": [
+     "de",
+     "dsb",
+     "en",
+     "x-default"
+    ]
+   }
+  },
+  "sitemap": {
+   "teil_sitemaps": 13,
+   "adressen": 121,
+   "intranet_adressen": []
+  },
+  "llms_txt": {
+   "status": 200,
+   "typ": "text/plain; charset=utf-8",
+   "zeilen": 49
+  },
+  "schnittstellen": {
+   "dienstleistungen_json": 26,
+   "dienstleistungen_csv": {
+    "status": 200,
+    "typ": "text/csv; charset=utf-8",
+    "zeilen_ohne_kopf": 26,
+    "kopf": "id;titel;kurzbeschreibung;adresse;lebenslagen;fachbereich;zustaendige_stelle;voraussetzungen;unterlagen;kosten;bearbeitungsdauer;fristen;rechtsgrundlagen;online_antrag;terminbuchung;suchbegriffe;geaen"
+   },
+   "ansprechpersonen_json": 23,
+   "interne_person_in_export": false
+  },
+  "intranet_ohne_anmeldung": {
+   "/intranet/": {
+    "status": 302,
+    "weiter_nach": "/wp-login.php?redirect_to=http%3A%2F%2F127.0.0.1%3A18480%2Fintranet%2F"
+   },
+   "/intranet/telefonverzeichnis/": {
+    "status": 302,
+    "weiter_nach": "/wp-login.php?redirect_to=http%3A%2F%2F127.0.0.1%3A18480%2Fintranet%2Ftelefonver"
+   },
+   "/intranet/meldungen/phishing-warnung/": {
+    "status": 302,
+    "weiter_nach": "/wp-login.php?redirect_to=http%3A%2F%2F127.0.0.1%3A18480%2Fintranet%2Fmeldungen%"
+   },
+   "/intranet/datei/dienstanweisung-it.pdf": {
+    "status": 302,
+    "weiter_nach": "/wp-login.php?redirect_to=http%3A%2F%2F127.0.0.1%3A18480%2Fintranet%2Fdatei%2Fdi"
+   },
+   "/wp-content/kreisportal-intern/dienstanweisung-it.pdf": {
+    "status": 403,
+    "weiter_nach": ""
+   },
+   "/ansprechpersonen/theo-testfall/ (interne Person)": {
+    "status": 404,
+    "weiter_nach": ""
+   },
+   "REST kp_meldung Einträge": 0,
+   "REST interne Person gefunden": 0,
+   "Suche nach interner Person, Treffer": 0
+  },
+  "intranet_mit_anmeldung": {
+   "/intranet/ status": 200,
+   "Datei status": 200,
+   "Datei typ": "application/pdf",
+   "wp-admin landet auf": "/intranet/"
+  },
+  "datenschutz": {
+   "fremde_anfragen": [],
+   "cookies_nach_5_seiten": 0
+  },
+  "seitengewicht": {
+   "/": {
+    "anfragen": 3,
+    "uebertragen_kb": 16.8
+   },
+   "/dienstleistungen/": {
+    "anfragen": 3,
+    "uebertragen_kb": 9.4
+   },
+   "/dienstleistungen/fahrzeug-zulassen/": {
+    "anfragen": 3,
+    "uebertragen_kb": 9.5
+   },
+   "/standorte/": {
+    "anfragen": 3,
+    "uebertragen_kb": 8.5
+   },
+   "/?s=Wohngeld": {
+    "anfragen": 3,
+    "uebertragen_kb": 8.2
+   }
+  }
+ },
+ "rechte": {
+  "admin": {
+   "rolle": "administrator",
+   "Dienstleistung „Bauantrag“ bearbeiten (Fachbereich Bauen)": true,
+   "Dienstleistung „Fahrzeug zulassen“ bearbeiten (Fachbereich Ordnung)": true,
+   "Inhalte veröffentlichen": true,
+   "Interne Meldung lesen": true,
+   "Interne Meldung (Zentrale Dienste) bearbeiten": true,
+   "Wissensartikel (Fachbereich Bauen) bearbeiten": true,
+   "Lebenslagen und Fachbereiche pflegen": true,
+   "Plugins oder Theme ändern": true,
+   "Benutzerkonten verwalten": true
+  },
+  "redaktion": {
+   "rolle": "kp_zentrale_redaktion",
+   "Dienstleistung „Bauantrag“ bearbeiten (Fachbereich Bauen)": true,
+   "Dienstleistung „Fahrzeug zulassen“ bearbeiten (Fachbereich Ordnung)": true,
+   "Inhalte veröffentlichen": true,
+   "Interne Meldung lesen": true,
+   "Interne Meldung (Zentrale Dienste) bearbeiten": true,
+   "Wissensartikel (Fachbereich Bauen) bearbeiten": true,
+   "Lebenslagen und Fachbereiche pflegen": true,
+   "Plugins oder Theme ändern": false,
+   "Benutzerkonten verwalten": false
+  },
+  "fachredaktion": {
+   "rolle": "kp_fachredaktion",
+   "Dienstleistung „Bauantrag“ bearbeiten (Fachbereich Bauen)": true,
+   "Dienstleistung „Fahrzeug zulassen“ bearbeiten (Fachbereich Ordnung)": false,
+   "Inhalte veröffentlichen": false,
+   "Interne Meldung lesen": true,
+   "Interne Meldung (Zentrale Dienste) bearbeiten": false,
+   "Wissensartikel (Fachbereich Bauen) bearbeiten": true,
+   "Lebenslagen und Fachbereiche pflegen": false,
+   "Plugins oder Theme ändern": false,
+   "Benutzerkonten verwalten": false
+  },
+  "mitarbeiterin": {
+   "rolle": "kp_mitarbeitende",
+   "Dienstleistung „Bauantrag“ bearbeiten (Fachbereich Bauen)": false,
+   "Dienstleistung „Fahrzeug zulassen“ bearbeiten (Fachbereich Ordnung)": false,
+   "Inhalte veröffentlichen": false,
+   "Interne Meldung lesen": true,
+   "Interne Meldung (Zentrale Dienste) bearbeiten": false,
+   "Wissensartikel (Fachbereich Bauen) bearbeiten": false,
+   "Lebenslagen und Fachbereiche pflegen": false,
+   "Plugins oder Theme ändern": false,
+   "Benutzerkonten verwalten": false
+  },
+  "besucher": {
+   "rolle": "(nicht angemeldet)",
+   "Dienstleistung „Bauantrag“ bearbeiten (Fachbereich Bauen)": false,
+   "Dienstleistung „Fahrzeug zulassen“ bearbeiten (Fachbereich Ordnung)": false,
+   "Inhalte veröffentlichen": false,
+   "Interne Meldung lesen": false,
+   "Interne Meldung (Zentrale Dienste) bearbeiten": false,
+   "Wissensartikel (Fachbereich Bauen) bearbeiten": false,
+   "Lebenslagen und Fachbereiche pflegen": false,
+   "Plugins oder Theme ändern": false,
+   "Benutzerkonten verwalten": false
+  }
+ },
+ "kontraste_handpruefung": [
+  {
+   "paar": "Karte: Ortsnamen auf der Kreisfläche",
+   "vorne": "#4a5659",
+   "hinten": "#e4eee1",
+   "verhaeltnis": 6.37,
+   "mindestens": 4.5,
+   "ok": true
+  },
+  {
+   "paar": "Karte: Ortsnamen auf dem Kartenhintergrund",
+   "vorne": "#4a5659",
+   "hinten": "#f6faf4",
+   "verhaeltnis": 7.19,
+   "mindestens": 4.5,
+   "ok": true
+  },
+  {
+   "paar": "Karte: Nummer auf Standort-Punkt",
+   "vorne": "#ffffff",
+   "hinten": "#0b5866",
+   "verhaeltnis": 8.07,
+   "mindestens": 4.5,
+   "ok": true
+  },
+  {
+   "paar": "Karte: Nummer auf nicht hervorgehobenem Punkt",
+   "vorne": "#ffffff",
+   "hinten": "#5a6a6d",
+   "verhaeltnis": 5.65,
+   "mindestens": 4.5,
+   "ok": true
+  },
+  {
+   "paar": "Karte: Kreisgrenze gegen Hintergrund (Grafik, 3:1)",
+   "vorne": "#6b7b7e",
+   "hinten": "#f6faf4",
+   "verhaeltnis": 4.18,
+   "mindestens": 3.0,
+   "ok": true
+  },
+  {
+   "paar": "Tabelle: Text auf Weiß",
+   "vorne": "#1b2426",
+   "hinten": "#ffffff",
+   "verhaeltnis": 15.83,
+   "mindestens": 4.5,
+   "ok": true
+  },
+  {
+   "paar": "Tabelle: Text auf Zebrastreifen",
+   "vorne": "#1b2426",
+   "hinten": "#f6f9f9",
+   "verhaeltnis": 14.95,
+   "mindestens": 4.5,
+   "ok": true
+  },
+  {
+   "paar": "Tabelle: Verweis auf Zebrastreifen",
+   "vorne": "#0b5866",
+   "hinten": "#f6f9f9",
+   "verhaeltnis": 7.62,
+   "mindestens": 4.5,
+   "ok": true
+  },
+  {
+   "paar": "Tabelle: Kopfzeile Weiß auf Petrol",
+   "vorne": "#ffffff",
+   "hinten": "#0b5866",
+   "verhaeltnis": 8.07,
+   "mindestens": 4.5,
+   "ok": true
+  },
+  {
+   "paar": "Etikett „offen“",
+   "vorne": "#ffffff",
+   "hinten": "#1d5e33",
+   "verhaeltnis": 7.77,
+   "mindestens": 4.5,
+   "ok": true
+  },
+  {
+   "paar": "Etikett „beendet“",
+   "vorne": "#2c3436",
+   "hinten": "#e6e9ea",
+   "verhaeltnis": 10.42,
+   "mindestens": 4.5,
+   "ok": true
+  },
+  {
+   "paar": "Etikett „Intern“",
+   "vorne": "#ffffff",
+   "hinten": "#5b2e83",
+   "verhaeltnis": 9.71,
+   "mindestens": 4.5,
+   "ok": true
+  }
+ ],
+ "php_protokoll_zeilen": 0,
+ "bilder": null
+}

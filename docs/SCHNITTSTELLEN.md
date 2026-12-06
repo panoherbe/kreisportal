@@ -65,7 +65,7 @@ fehlen absichtlich.
 | jede Seite | strukturierte Daten nach schema.org als JSON-LD: `GovernmentService`, `Event`, `JobPosting`, `GovernmentOrganization`, `GovernmentOffice`, `Person`, `BreadcrumbList`, auf der Startseite `WebSite` mit Suchfunktion |
 | `/wp-json/wp/v2/…` | REST-API des WordPress-Kerns (lesend; private Einträge nur mit Anmeldung) |
 
-## Anbindung weiterer Systeme (im Auftrag zu ergänzen)
+## Anbindung weiterer Systeme (bei einer Einführung zu ergänzen)
 
 - **Terminvergabe:** Jede Dienstleistung hat das Feld „Terminbuchung (Adresse im Terminsystem)“.
   Der Knopf „Termin online buchen“ führt dorthin. Eine tiefere Anbindung (freie Termine auf der

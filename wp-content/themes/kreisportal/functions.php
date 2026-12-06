@@ -43,7 +43,8 @@ add_filter( 'script_loader_src', 'kreisportal_ohne_version', 20 );
 remove_action( 'wp_enqueue_scripts', 'wp_enqueue_block_template_skip_link' );
 remove_action( 'wp_footer', 'the_block_template_skip_link' );
 
-/* Keine Anfragen an fremde Server, keine unnötigen Kopfzeilen. */
+/* Keine Anfragen an fremde Server, keine unnötigen Kopfzeilen. Keine Profilbilder (Gravatar). */
+add_filter( 'pre_option_show_avatars', '__return_zero' );
 remove_action( 'wp_head', 'print_emoji_detection_script', 7 );
 remove_action( 'wp_print_styles', 'print_emoji_styles' );
 remove_action( 'admin_print_scripts', 'print_emoji_detection_script' );
@@ -217,6 +218,6 @@ function kreisportal_fuss(): string {
 	$html .= '<p>Telefon: <a href="tel:+493023125100">030 23125-100</a><br>E-Mail: <a href="mailto:post@lindenheide.example">post@lindenheide.example</a></p></section>';
 	$html .= '<nav aria-labelledby="kp-fuss-service"><h2 id="kp-fuss-service">Service</h2><ul>' . $link( '/dienstleistungen/', 'Dienstleistungen von A bis Z' ) . $link( '/ansprechpersonen/', 'Ansprechpersonen' ) . $link( '/standorte/', 'Standorte und Öffnungszeiten' ) . $link( '/downloads/', 'Formulare und Downloads' ) . $link( '/ueber-den-landkreis/', 'Über den Landkreis' ) . '</ul></nav>';
 	$html .= '<nav aria-labelledby="kp-fuss-recht"><h2 id="kp-fuss-recht">Barrierefreiheit und Rechtliches</h2><ul>' . $link( '/barrierefreiheit/', 'Erklärung zur Barrierefreiheit' ) . '<li><a href="mailto:barrierefreiheit@lindenheide.example">Barriere melden</a></li>' . $link( '/leichte-sprache/', 'Leichte Sprache' ) . $link( '/gebaerdensprache/', 'Gebärdensprache' ) . $link( '/impressum/', 'Impressum' ) . $link( '/datenschutz/', 'Datenschutz' ) . '</ul></nav>';
-	$html .= '</div><div class="kp-breite kp-fuss-unten"><p>Prototyp mit erfundenen Beispieldaten. Quelltext unter AGPL-3.0. Umsetzung: <a href="https://panoherbe.com">panoherbe.com</a></p></div></div>';
+	$html .= '</div><div class="kp-breite kp-fuss-unten"><p>Prototyp mit erfundenen Beispieldaten. Quelltext unter AGPL-3.0-or-later: <a href="https://github.com/panoherbe/kreisportal">Quelltext</a>. Umsetzung: <a href="https://panoherbe.com">panoherbe.com</a></p></div></div>';
 	return $html;
 }
