@@ -88,6 +88,7 @@ def main():
         "html_pruefung": dict(html_zusammenfassung(html) or {}, seiten=html_seiten),
         "struktur": lies(ordner, "struktur.json"),
         "rechte": lies(ordner, "rechte.json"),
+        "kontraste_handpruefung": lies(ordner, "kontraste.json"),
         "php_protokoll_zeilen": int(lies(ordner, "php-protokoll-zeilen.txt", "0") or 0),
         "bilder": lies(ordner, "bilder.json"),
     }

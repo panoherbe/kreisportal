@@ -74,6 +74,9 @@ function kp_begriffe_auswahl( string $taxonomie ): array {
 
 /** Häufige Suchen als Verweise. */
 function kp_beliebte_suchen_html(): string {
+	if ( kp_statisch() ) {
+		return '';
+	}
 	$begriffe = array( 'Auto anmelden', 'Führerschein', 'Elterngeld', 'Wohngeld', 'Bauantrag', 'Sperrmüll' );
 	$html     = '<div class="kp-beliebt"><h2 class="kp-beliebt-titel">Oft gesucht</h2><ul>';
 	foreach ( $begriffe as $b ) {
@@ -294,7 +297,7 @@ function kp_karte_svg( array $standorte, int $hervor = 0 ): string {
 	foreach ( array_values( $standorte ) as $i => $s ) {
 		$x     = (float) kp_m( $s->ID, 'kp_karte_x' ) * 6;
 		$y     = (float) kp_m( $s->ID, 'kp_karte_y' ) * 4;
-		$farbe = ( $hervor && $hervor !== $s->ID ) ? '#6b7b7e' : '#0b5866';
+		$farbe = ( $hervor && $hervor !== $s->ID ) ? '#5a6a6d' : '#0b5866';
 		$svg  .= '<circle cx="' . $x . '" cy="' . $y . '" r="15" fill="' . $farbe . '" stroke="#fff" stroke-width="3"/><text x="' . $x . '" y="' . ( $y + 5 ) . '" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" font-family="system-ui, sans-serif">' . ( $i + 1 ) . '</text>';
 	}
 	return $svg . '</svg>';
@@ -728,7 +731,9 @@ function kp_archiv_veranstaltungen( ?WP_Term $art = null ): string {
 		$html .= '<li>' . kp_termin_html( $p, 3 ) . '</li>';
 	}
 	$html .= '</ul>';
-	$html .= '<p>' . ( $vergangen ? '<a href="' . esc_url( remove_query_arg( 'zeit' ) ) . '">Kommende Veranstaltungen</a>' : '<a href="' . esc_url( add_query_arg( 'zeit', 'vergangen' ) ) . '">Vergangene Veranstaltungen</a>' ) . '</p>';
+	if ( ! kp_statisch() ) {
+		$html .= '<p>' . ( $vergangen ? '<a href="' . esc_url( remove_query_arg( 'zeit' ) ) . '">Kommende Veranstaltungen</a>' : '<a href="' . esc_url( add_query_arg( 'zeit', 'vergangen' ) ) . '">Vergangene Veranstaltungen</a>' ) . '</p>';
+	}
 	return $html;
 }
 
@@ -777,12 +782,14 @@ function kp_archiv_ausschreibungen(): string {
 		$liste = array_filter( $liste, static fn( $p ) => kp_ausschreibung_status( $p ) === $filter );
 	}
 	$html  = kp_kopf( 'Ausschreibungen und Vergaben', 'Öffentliche Aufträge des Landkreises. Die vollständigen Unterlagen und die Abgabe laufen über die Vergabeplattform.' );
-	$html .= '<nav class="kp-reiter" aria-label="Ausschreibungen nach Status"><ul>';
-	foreach ( array( '' => 'Alle', 'offen' => 'Offen', 'beendet' => 'Beendet' ) as $wert => $name ) {
-		$url   = $wert ? add_query_arg( 'status', $wert, get_post_type_archive_link( 'kp_ausschreibung' ) ) : get_post_type_archive_link( 'kp_ausschreibung' );
-		$html .= '<li><a href="' . esc_url( $url ) . '"' . ( $filter === $wert ? ' aria-current="page"' : '' ) . '>' . esc_html( $name ) . '</a></li>';
+	if ( ! kp_statisch() ) {
+		$html .= '<nav class="kp-reiter" aria-label="Ausschreibungen nach Status"><ul>';
+		foreach ( array( '' => 'Alle', 'offen' => 'Offen', 'beendet' => 'Beendet' ) as $wert => $name ) {
+			$url   = $wert ? add_query_arg( 'status', $wert, get_post_type_archive_link( 'kp_ausschreibung' ) ) : get_post_type_archive_link( 'kp_ausschreibung' );
+			$html .= '<li><a href="' . esc_url( $url ) . '"' . ( $filter === $wert ? ' aria-current="page"' : '' ) . '>' . esc_html( $name ) . '</a></li>';
+		}
+		$html .= '</ul></nav>';
 	}
-	$html .= '</ul></nav>';
 	if ( ! $liste ) {
 		return $html . '<p>Keine Ausschreibungen in dieser Auswahl.</p>';
 	}

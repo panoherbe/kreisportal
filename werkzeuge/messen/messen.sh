@@ -17,8 +17,8 @@ docker run --rm --network host --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD"
 
 case "${NUR:-alles}" in alles|*struktur*)
 	docker run --rm --user "$(id -u):$(id -g)" -v "$PWD/.cache/html":/seiten:ro ghcr.io/validator/validator:latest \
-		java -jar /vnu.jar --format json --exit-zero-always /seiten/ > "$AUS/html-pruefung.json" 2>&1
-	docker run --rm ghcr.io/validator/validator:latest java -jar /vnu.jar --version > "$AUS/html-pruefer-version.txt" 2>&1 || true
+		java -jar /vnu.jar --format json --exit-zero-always /seiten/ 2>&1 | grep -v '^Picked up JAVA_TOOL_OPTIONS' > "$AUS/html-pruefung.json"
+	docker run --rm ghcr.io/validator/validator:latest java -jar /vnu.jar --version 2>&1 | grep -v '^Picked up JAVA_TOOL_OPTIONS' > "$AUS/html-pruefer-version.txt" || true
 	;;
 esac
 
@@ -28,4 +28,5 @@ docker compose exec -T wordpress sh -c 'test -f wp-content/debug.log && wc -l < 
 for bild in wordpress:7.1.5-php8.6-apache wordpress:cli-2.12.0-php8.6 mariadb:12.3.4 mcr.microsoft.com/playwright/python:v1.65.3-noble ghcr.io/validator/validator:latest; do
 	printf '%s %s\n' "$bild" "$(docker image inspect "$bild" --format '{{index .RepoDigests 0}}')"
 done > "$AUS/images.txt"
-docker run --rm -v "$PWD":/k -w /k python:3.13-slim-trixie python3 werkzeuge/messen/zusammenfassen.py "$AUS"
+docker run --rm --user "$(id -u):$(id -g)" -v "$PWD":/k -w /k python:3.13-slim-trixie python3 werkzeuge/messen/kontraste.py "$AUS/kontraste.json"
+docker run --rm --user "$(id -u):$(id -g)" -v "$PWD":/k -w /k python:3.13-slim-trixie python3 werkzeuge/messen/zusammenfassen.py "$AUS"
