@@ -1,0 +1,5 @@
+wordpress:7.1.5-php8.6-apache wordpress@sha256:462758be945c1b380dccc4bb659decd8db7af45d0b7b124490839e658ffc28a4
+wordpress:cli-2.12.0-php8.6 wordpress@sha256:8a5eb918e3c5db3ad25ec2aea80fd4701903755a719311343ba27a81e5578a0e
+mariadb:12.3.4 mariadb@sha256:627879448e584e4483ca080e2278c504e222324a745185b4e313a4e9a5ae3bba
+mcr.microsoft.com/playwright/python:v1.65.3-noble mcr.microsoft.com/playwright/python@sha256:480ed4660a817474a498c4d4f8cd58871a6d4354e57aa048d8ed53c3f2cc17f6
+ghcr.io/validator/validator:latest ghcr.io/validator/validator@sha256:2dd4135ca29ec0ebf40d8cc34041214f43a516396384283ea92c98e67a3cd5e2

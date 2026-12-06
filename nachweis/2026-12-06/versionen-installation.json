@@ -1,0 +1,24 @@
+{
+    "wordpress": "7.1.5",
+    "php": "8.6.0",
+    "datenbank": "12.3.4-MariaDB-ubu2404",
+    "sprache": "de_DE",
+    "theme": "Kreisportal 0.1.0",
+    "plugins": [
+        "kreisportal-inhalte\/kreisportal-inhalte.php"
+    ],
+    "inhalte": {
+        "kp_dienstleistung": 26,
+        "kp_person": 27,
+        "kp_einheit": 19,
+        "kp_standort": 4,
+        "kp_veranstaltung": 10,
+        "kp_stelle": 4,
+        "kp_ausschreibung": 3,
+        "kp_meldung": 5,
+        "kp_wissen": 11,
+        "kp_intranet": 12,
+        "post": 6,
+        "page": 12
+    }
+}

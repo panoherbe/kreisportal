@@ -56,7 +56,7 @@ fehlen absichtlich.
 
 `id`, `name`, `kurzname`, `art`, `uebergeordnet`, `leitung`, `telefon`, `email`, `adresse`.
 
-## Weitere maschinenlesbare Angebote
+## Weitere maschinenlesbare Daten
 
 | Adresse | Inhalt |
 |---|---|

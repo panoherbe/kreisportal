@@ -1,0 +1,1225 @@
+[
+ {
+  "ansicht": "Startseite",
+  "pfad": "/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Dienstleistungen A bis Z",
+  "pfad": "/dienstleistungen/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/dienstleistungen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Dienstleistungen gefiltert",
+  "pfad": "/dienstleistungen/?q=auto&lebenslage=auto-verkehr",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/dienstleistungen/?q=auto&lebenslage=auto-verkehr",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Dienstleistung",
+  "pfad": "/dienstleistungen/fahrzeug-zulassen/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/dienstleistungen/fahrzeug-zulassen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Lebenslage",
+  "pfad": "/lebenslagen/familie-kinder/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/lebenslagen/familie-kinder/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Suche mit Treffern",
+  "pfad": "/?s=Auto+anmelden",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/?s=Auto+anmelden",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Suche mit Filter",
+  "pfad": "/?s=antrag&typ=dienstleistung&lebenslage=bauen-wohnen",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/?s=antrag&typ=dienstleistung&lebenslage=bauen-wohnen",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Suche ohne Treffer mit Vorschlag",
+  "pfad": "/?s=Fuererschein",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/?s=Fuererschein",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Ansprechpersonen",
+  "pfad": "/ansprechpersonen/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/ansprechpersonen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Ansprechperson",
+  "pfad": "/ansprechpersonen/nora-normal/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/ansprechpersonen/nora-normal/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Verwaltung und Organigramm",
+  "pfad": "/verwaltung/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/verwaltung/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Organisationseinheit",
+  "pfad": "/verwaltung/landraetin/dezernat-2/strassenverkehrsamt/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/verwaltung/landraetin/dezernat-2/strassenverkehrsamt/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Fachbereich",
+  "pfad": "/fachbereiche/bauen-umwelt/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/fachbereiche/bauen-umwelt/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Standorte mit Karte",
+  "pfad": "/standorte/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/standorte/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [
+   {
+    "regel": "color-contrast",
+    "stellen": 8,
+    "beispiele": [
+     [
+      "text[x=\"292\"]"
+     ],
+     [
+      "text[x=\"442\"]"
+     ],
+     [
+      "text[x=\"166\"]"
+     ]
+    ],
+    "grund": "Element's background color could not be determined because it is overlapped by another element"
+   }
+  ],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Standort",
+  "pfad": "/standorte/kreishaus-haselfurt/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/standorte/kreishaus-haselfurt/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [
+   {
+    "regel": "color-contrast",
+    "stellen": 8,
+    "beispiele": [
+     [
+      "text[x=\"292\"]"
+     ],
+     [
+      "text[x=\"442\"]"
+     ],
+     [
+      "text[x=\"166\"]"
+     ]
+    ],
+    "grund": "Element's background color could not be determined because it is overlapped by another element"
+   }
+  ],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Aktuelles und Presse",
+  "pfad": "/aktuelles/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/aktuelles/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Pressemitteilung",
+  "pfad": "/presse/haushalt-2027/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/presse/haushalt-2027/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Veranstaltungen",
+  "pfad": "/veranstaltungen/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/veranstaltungen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Veranstaltung",
+  "pfad": "/veranstaltungen/kreistag-sitzung/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/veranstaltungen/kreistag-sitzung/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Stellenangebote",
+  "pfad": "/stellen/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/stellen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Stellenangebot",
+  "pfad": "/stellen/sachbearbeitung-kfz-zulassung/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/stellen/sachbearbeitung-kfz-zulassung/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Ausschreibungen",
+  "pfad": "/ausschreibungen/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/ausschreibungen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Ausschreibung",
+  "pfad": "/ausschreibungen/unterhaltsreinigung-kreishaus/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/ausschreibungen/unterhaltsreinigung-kreishaus/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Downloads",
+  "pfad": "/downloads/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/downloads/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Standardseite mit Tabelle",
+  "pfad": "/ueber-den-landkreis/kreistag/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/ueber-den-landkreis/kreistag/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Erklärung zur Barrierefreiheit",
+  "pfad": "/barrierefreiheit/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/barrierefreiheit/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Leichte Sprache",
+  "pfad": "/leichte-sprache/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/leichte-sprache/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Gebärdensprache",
+  "pfad": "/gebaerdensprache/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/gebaerdensprache/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "English",
+  "pfad": "/en/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/en/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Dolnoserbski (Muster)",
+  "pfad": "/dsb/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/dsb/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Seite nicht gefunden (404)",
+  "pfad": "/diese-seite-gibt-es-nicht/",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 404,
+  "endadresse": "/diese-seite-gibt-es-nicht/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Anmeldung (WordPress-Kern)",
+  "pfad": "/wp-login.php",
+  "intranet": false,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/wp-login.php",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Start",
+  "pfad": "/intranet/",
+  "intranet": true,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/intranet/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Telefonverzeichnis",
+  "pfad": "/intranet/telefonverzeichnis/",
+  "intranet": true,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/intranet/telefonverzeichnis/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Telefonverzeichnis gesucht",
+  "pfad": "/intranet/telefonverzeichnis/?q=it",
+  "intranet": true,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/intranet/telefonverzeichnis/?q=it",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Organigramm",
+  "pfad": "/intranet/organigramm/",
+  "intranet": true,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/intranet/organigramm/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Wissensdatenbank",
+  "pfad": "/intranet/wissen/",
+  "intranet": true,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/intranet/wissen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Wissensartikel",
+  "pfad": "/intranet/wissen/gleitzeit/",
+  "intranet": true,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/intranet/wissen/gleitzeit/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Meldungen",
+  "pfad": "/intranet/meldungen/",
+  "intranet": true,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/intranet/meldungen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Meldung",
+  "pfad": "/intranet/meldungen/phishing-warnung/",
+  "intranet": true,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/intranet/meldungen/phishing-warnung/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Dokumente",
+  "pfad": "/intranet/dokumente/",
+  "intranet": true,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/intranet/dokumente/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Termine und Fortbildungen",
+  "pfad": "/intranet/termine/",
+  "intranet": true,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/intranet/termine/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Stellen intern",
+  "pfad": "/intranet/stellen/",
+  "intranet": true,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/intranet/stellen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Neu im Haus (Checkliste)",
+  "pfad": "/intranet/neu-im-haus/",
+  "intranet": true,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/intranet/neu-im-haus/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Fachbereichsseite",
+  "pfad": "/intranet/fachbereiche/bauen-umwelt/",
+  "intranet": true,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/intranet/fachbereiche/bauen-umwelt/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: interne Ansprechperson",
+  "pfad": "/ansprechpersonen/theo-testfall/",
+  "intranet": true,
+  "geraet": "desktop",
+  "status": 200,
+  "endadresse": "/ansprechpersonen/theo-testfall/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Startseite",
+  "pfad": "/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Dienstleistungen A bis Z",
+  "pfad": "/dienstleistungen/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/dienstleistungen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Dienstleistungen gefiltert",
+  "pfad": "/dienstleistungen/?q=auto&lebenslage=auto-verkehr",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/dienstleistungen/?q=auto&lebenslage=auto-verkehr",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Dienstleistung",
+  "pfad": "/dienstleistungen/fahrzeug-zulassen/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/dienstleistungen/fahrzeug-zulassen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Lebenslage",
+  "pfad": "/lebenslagen/familie-kinder/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/lebenslagen/familie-kinder/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Suche mit Treffern",
+  "pfad": "/?s=Auto+anmelden",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/?s=Auto+anmelden",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Suche mit Filter",
+  "pfad": "/?s=antrag&typ=dienstleistung&lebenslage=bauen-wohnen",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/?s=antrag&typ=dienstleistung&lebenslage=bauen-wohnen",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Suche ohne Treffer mit Vorschlag",
+  "pfad": "/?s=Fuererschein",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/?s=Fuererschein",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Ansprechpersonen",
+  "pfad": "/ansprechpersonen/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/ansprechpersonen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Ansprechperson",
+  "pfad": "/ansprechpersonen/nora-normal/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/ansprechpersonen/nora-normal/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Verwaltung und Organigramm",
+  "pfad": "/verwaltung/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/verwaltung/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Organisationseinheit",
+  "pfad": "/verwaltung/landraetin/dezernat-2/strassenverkehrsamt/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/verwaltung/landraetin/dezernat-2/strassenverkehrsamt/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Fachbereich",
+  "pfad": "/fachbereiche/bauen-umwelt/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/fachbereiche/bauen-umwelt/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Standorte mit Karte",
+  "pfad": "/standorte/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/standorte/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [
+   {
+    "regel": "color-contrast",
+    "stellen": 8,
+    "beispiele": [
+     [
+      "text[x=\"292\"]"
+     ],
+     [
+      "text[x=\"442\"]"
+     ],
+     [
+      "text[x=\"166\"]"
+     ]
+    ],
+    "grund": "Element's background color could not be determined because it is overlapped by another element"
+   }
+  ],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Standort",
+  "pfad": "/standorte/kreishaus-haselfurt/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/standorte/kreishaus-haselfurt/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [
+   {
+    "regel": "color-contrast",
+    "stellen": 8,
+    "beispiele": [
+     [
+      "text[x=\"292\"]"
+     ],
+     [
+      "text[x=\"442\"]"
+     ],
+     [
+      "text[x=\"166\"]"
+     ]
+    ],
+    "grund": "Element's background color could not be determined because it is overlapped by another element"
+   }
+  ],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Aktuelles und Presse",
+  "pfad": "/aktuelles/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/aktuelles/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Pressemitteilung",
+  "pfad": "/presse/haushalt-2027/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/presse/haushalt-2027/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Veranstaltungen",
+  "pfad": "/veranstaltungen/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/veranstaltungen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Veranstaltung",
+  "pfad": "/veranstaltungen/kreistag-sitzung/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/veranstaltungen/kreistag-sitzung/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Stellenangebote",
+  "pfad": "/stellen/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/stellen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Stellenangebot",
+  "pfad": "/stellen/sachbearbeitung-kfz-zulassung/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/stellen/sachbearbeitung-kfz-zulassung/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Ausschreibungen",
+  "pfad": "/ausschreibungen/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/ausschreibungen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [
+   {
+    "regel": "color-contrast",
+    "stellen": 4,
+    "beispiele": [
+     [
+      "tr:nth-child(1) > td:nth-child(3)"
+     ],
+     [
+      "tr:nth-child(1) > td:nth-child(4)"
+     ],
+     [
+      "tr:nth-child(3) > td:nth-child(3)"
+     ]
+    ],
+    "grund": "Element's background color could not be determined because it's partially obscured by another element"
+   }
+  ],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Ausschreibung",
+  "pfad": "/ausschreibungen/unterhaltsreinigung-kreishaus/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/ausschreibungen/unterhaltsreinigung-kreishaus/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Downloads",
+  "pfad": "/downloads/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/downloads/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Standardseite mit Tabelle",
+  "pfad": "/ueber-den-landkreis/kreistag/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/ueber-den-landkreis/kreistag/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Erklärung zur Barrierefreiheit",
+  "pfad": "/barrierefreiheit/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/barrierefreiheit/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Leichte Sprache",
+  "pfad": "/leichte-sprache/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/leichte-sprache/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Gebärdensprache",
+  "pfad": "/gebaerdensprache/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/gebaerdensprache/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "English",
+  "pfad": "/en/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/en/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Dolnoserbski (Muster)",
+  "pfad": "/dsb/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/dsb/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Seite nicht gefunden (404)",
+  "pfad": "/diese-seite-gibt-es-nicht/",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 404,
+  "endadresse": "/diese-seite-gibt-es-nicht/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Anmeldung (WordPress-Kern)",
+  "pfad": "/wp-login.php",
+  "intranet": false,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/wp-login.php",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Start",
+  "pfad": "/intranet/",
+  "intranet": true,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/intranet/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Telefonverzeichnis",
+  "pfad": "/intranet/telefonverzeichnis/",
+  "intranet": true,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/intranet/telefonverzeichnis/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [
+   {
+    "regel": "color-contrast",
+    "stellen": 71,
+    "beispiele": [
+     [
+      "tr:nth-child(1) > td:nth-child(3)"
+     ],
+     [
+      "a[href=\"tel:+493023125200\"]"
+     ],
+     [
+      "tr:nth-child(1) > td:nth-child(5)"
+     ]
+    ],
+    "grund": "Element's background color could not be determined because it's partially obscured by another element"
+   }
+  ],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Telefonverzeichnis gesucht",
+  "pfad": "/intranet/telefonverzeichnis/?q=it",
+  "intranet": true,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/intranet/telefonverzeichnis/?q=it",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [
+   {
+    "regel": "color-contrast",
+    "stellen": 46,
+    "beispiele": [
+     [
+      "tr:nth-child(1) > td:nth-child(3)"
+     ],
+     [
+      "a[href=\"tel:+493023125330\"]"
+     ],
+     [
+      "tr:nth-child(1) > td:nth-child(5)"
+     ]
+    ],
+    "grund": "Element's background color could not be determined because it's partially obscured by another element"
+   }
+  ],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Organigramm",
+  "pfad": "/intranet/organigramm/",
+  "intranet": true,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/intranet/organigramm/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Wissensdatenbank",
+  "pfad": "/intranet/wissen/",
+  "intranet": true,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/intranet/wissen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Wissensartikel",
+  "pfad": "/intranet/wissen/gleitzeit/",
+  "intranet": true,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/intranet/wissen/gleitzeit/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Meldungen",
+  "pfad": "/intranet/meldungen/",
+  "intranet": true,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/intranet/meldungen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Meldung",
+  "pfad": "/intranet/meldungen/phishing-warnung/",
+  "intranet": true,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/intranet/meldungen/phishing-warnung/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Dokumente",
+  "pfad": "/intranet/dokumente/",
+  "intranet": true,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/intranet/dokumente/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Termine und Fortbildungen",
+  "pfad": "/intranet/termine/",
+  "intranet": true,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/intranet/termine/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Stellen intern",
+  "pfad": "/intranet/stellen/",
+  "intranet": true,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/intranet/stellen/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Neu im Haus (Checkliste)",
+  "pfad": "/intranet/neu-im-haus/",
+  "intranet": true,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/intranet/neu-im-haus/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: Fachbereichsseite",
+  "pfad": "/intranet/fachbereiche/bauen-umwelt/",
+  "intranet": true,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/intranet/fachbereiche/bauen-umwelt/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ },
+ {
+  "ansicht": "Intranet: interne Ansprechperson",
+  "pfad": "/ansprechpersonen/theo-testfall/",
+  "intranet": true,
+  "geraet": "mobil",
+  "status": 200,
+  "endadresse": "/ansprechpersonen/theo-testfall/",
+  "verstoesse": [],
+  "verstoesse_anzahl": 0,
+  "handpruefung": [],
+  "axe_version": "4.14.1"
+ }
+]

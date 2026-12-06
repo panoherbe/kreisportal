@@ -1,0 +1,62 @@
+{
+    "admin": {
+        "rolle": "administrator",
+        "Dienstleistung „Bauantrag“ bearbeiten (Fachbereich Bauen)": true,
+        "Dienstleistung „Fahrzeug zulassen“ bearbeiten (Fachbereich Ordnung)": true,
+        "Inhalte veröffentlichen": true,
+        "Interne Meldung lesen": true,
+        "Interne Meldung (Zentrale Dienste) bearbeiten": true,
+        "Wissensartikel (Fachbereich Bauen) bearbeiten": true,
+        "Lebenslagen und Fachbereiche pflegen": true,
+        "Plugins oder Theme ändern": true,
+        "Benutzerkonten verwalten": true
+    },
+    "redaktion": {
+        "rolle": "kp_zentrale_redaktion",
+        "Dienstleistung „Bauantrag“ bearbeiten (Fachbereich Bauen)": true,
+        "Dienstleistung „Fahrzeug zulassen“ bearbeiten (Fachbereich Ordnung)": true,
+        "Inhalte veröffentlichen": true,
+        "Interne Meldung lesen": true,
+        "Interne Meldung (Zentrale Dienste) bearbeiten": true,
+        "Wissensartikel (Fachbereich Bauen) bearbeiten": true,
+        "Lebenslagen und Fachbereiche pflegen": true,
+        "Plugins oder Theme ändern": false,
+        "Benutzerkonten verwalten": false
+    },
+    "fachredaktion": {
+        "rolle": "kp_fachredaktion",
+        "Dienstleistung „Bauantrag“ bearbeiten (Fachbereich Bauen)": true,
+        "Dienstleistung „Fahrzeug zulassen“ bearbeiten (Fachbereich Ordnung)": false,
+        "Inhalte veröffentlichen": false,
+        "Interne Meldung lesen": true,
+        "Interne Meldung (Zentrale Dienste) bearbeiten": false,
+        "Wissensartikel (Fachbereich Bauen) bearbeiten": true,
+        "Lebenslagen und Fachbereiche pflegen": false,
+        "Plugins oder Theme ändern": false,
+        "Benutzerkonten verwalten": false
+    },
+    "mitarbeiterin": {
+        "rolle": "kp_mitarbeitende",
+        "Dienstleistung „Bauantrag“ bearbeiten (Fachbereich Bauen)": false,
+        "Dienstleistung „Fahrzeug zulassen“ bearbeiten (Fachbereich Ordnung)": false,
+        "Inhalte veröffentlichen": false,
+        "Interne Meldung lesen": true,
+        "Interne Meldung (Zentrale Dienste) bearbeiten": false,
+        "Wissensartikel (Fachbereich Bauen) bearbeiten": false,
+        "Lebenslagen und Fachbereiche pflegen": false,
+        "Plugins oder Theme ändern": false,
+        "Benutzerkonten verwalten": false
+    },
+    "besucher": {
+        "rolle": "(nicht angemeldet)",
+        "Dienstleistung „Bauantrag“ bearbeiten (Fachbereich Bauen)": false,
+        "Dienstleistung „Fahrzeug zulassen“ bearbeiten (Fachbereich Ordnung)": false,
+        "Inhalte veröffentlichen": false,
+        "Interne Meldung lesen": false,
+        "Interne Meldung (Zentrale Dienste) bearbeiten": false,
+        "Wissensartikel (Fachbereich Bauen) bearbeiten": false,
+        "Lebenslagen und Fachbereiche pflegen": false,
+        "Plugins oder Theme ändern": false,
+        "Benutzerkonten verwalten": false
+    }
+}
