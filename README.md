@@ -41,6 +41,8 @@ Alle Zahlen stehen mit Messweg im [Messprotokoll](nachweis/2026-12-06/PROTOKOLL.
 
 ## In zwei Minuten selbst prüfen
 
+**Im Browser, ohne Installation:** [Vorschau auf panoherbe.com](https://www.panoherbe.com/projekte/kreisportal)
+
 **Ohne Installation:** oben auf dieser Seite „Code“ → „Download ZIP“ wählen, entpacken und `demo/index.html` im
 Browser öffnen. Das ist eine statische Vorschau der Website mit 122 Seiten. Suche, Filter und Intranet brauchen den Server; die Seiten
 sagen das selbst.
