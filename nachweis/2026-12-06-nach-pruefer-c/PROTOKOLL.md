@@ -1,5 +1,8 @@
 # Nachmessung nach dem unabhängigen Endcheck (06.12.2026, abends)
 
+> **Hinweis 11.12.2026:** Skripte (`werkzeuge/`) und statische Vorschau (`demo/`) gehören zum vollen Stand und sind
+> in der Demo-Version dieses Repositorys nicht enthalten; die Messdateien in diesem Ordner sind unverändert.
+
 Ergänzt das Messprotokoll [`../2026-12-06/PROTOKOLL.md`](../2026-12-06/PROTOKOLL.md); jenes bleibt unverändert.
 
 **Geändert nach dem Endcheck:** Ein Fachredaktionskonto ohne zugewiesenen Fachbereich darf nichts bearbeiten

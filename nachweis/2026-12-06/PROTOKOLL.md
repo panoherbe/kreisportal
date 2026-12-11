@@ -1,5 +1,8 @@
 # Messprotokoll vom 06.12.2026
 
+> **Hinweis 11.12.2026:** Skripte (`werkzeuge/`) und statische Vorschau (`demo/`) gehören zum vollen Stand und sind
+> in der Demo-Version dieses Repositorys nicht enthalten; die Messdateien in diesem Ordner sind unverändert.
+
 Gemessen wurde der Stand von Commit `40eaae5`, Messlauf beendet am 06.12.2026 um 21:04 Uhr
 (Zeitstempel `erstellt` in `ergebnisse.json`). Danach nur noch geändert: Commit `1ccd781` lässt bei
 Abrufen für die statische Vorschau die Versionsangabe `?ver=` an Stilvorlage und Skript weg; die
